@@ -6,8 +6,8 @@
     "@/*": "./src/*"
   },
   "scripts": {
-    "start": "npx tsx src/index.ts",
-    "dev": "npx tsx --watch src/index.ts"
+    "start": "node init && npx tsx src/index.ts",
+    "dev": "node init && npx tsx --watch src/index.ts"
   },
   "devDependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
