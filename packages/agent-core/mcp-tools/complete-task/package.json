@@ -4,7 +4,7 @@
   "type": "module",
   "main": "src/index.ts",
   "scripts": {
-    "start": "npx tsx src/index.ts"
+    "start": "node init && npx tsx src/index.ts"
   },
   "devDependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0"

@@ -9,8 +9,6 @@ release/
 out/
 
 # Environment files
-.env
-.env.local
 .env*.local
 
 # Vercel
@@ -20,7 +18,6 @@ out/
 *.tsbuildinfo
 
 # Editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -74,3 +71,4 @@ apps/desktop/resources/nodejs/
 # Test local agent Chrome profile
 .accomplish-test-local-agent-chrome/
 .worktrees
+config.bat
